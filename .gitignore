@@ -1,0 +1,41 @@
+# Local credentials and Kubernetes secrets
+**/secret.yaml
+**/secret.yml
+**/secret.local.yaml
+**/secret.local.yml
+!**/secret.example.yaml
+!**/secret.example.yml
+
+# Kubernetes and cloud credentials
+.kube/
+.kubeconfig
+kubeconfig
+*.kubeconfig
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Downloaded binaries and archives
+minikube-linux-amd64
+minikube.exe
+*.tar
+*.tar.gz
+*.zip
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
