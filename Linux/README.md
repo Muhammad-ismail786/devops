@@ -172,5 +172,4 @@ Each project should include:
 Update this status only after completing and verifying practical work.
 
 ---
-
 **Goal:** Develop strong Linux system administration skills and confidently manage Linux environments used in software engineering, cloud computing, and DevOps.
